@@ -117,7 +117,17 @@ This mode reads records only after the user requests it. It does not automatical
 列出交接文档路径，并说明还需要上传哪些代码、数据或其他文件。
 不要自动执行其他任务。
 ```
+### 9. Recommended: new windows
+```text
+请完整读取我上传的 HANDOFF_EXPORT.md。
 
+恢复项目背景、当前进度、关键决策和约束。
+先告诉我你对项目的理解，以及下一步应该做什么。
+
+不要重复已经完成的工作。
+如果缺少必要的代码、数据或其他文件，
+请明确告诉我需要补充哪些文件。
+```
 ## Repository layout
 
 ```text
